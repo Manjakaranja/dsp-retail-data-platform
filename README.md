@@ -149,7 +149,7 @@ Traceback (most recent call last):
     assert sources[nom][cle].is_unique, nom
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
 AssertionError: clients
-
+```
 ---
 
 ## 6. Chargement de l'entrepôt (`sql/02-chargement.sql`)
